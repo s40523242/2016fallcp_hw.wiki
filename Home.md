@@ -23,6 +23,8 @@ Fork定義：為一種特殊連結，下層可提交改版內容，由上層同�
 
 建立個人網頁，以"s"+學號.github.io：https://s40523239.github.io/
 
+上課進度影片:http://chiamingyen.github.io/kmolab/blog/ji-suan-ji-cheng-shi-er.html
+
 W3：
 
 課程導引網誌: http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
