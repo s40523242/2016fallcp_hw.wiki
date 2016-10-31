@@ -21,11 +21,11 @@ W1、W2：
 
     建立個人網頁，以"s"+學號.github.io：https://s40523239.github.io/
 
-    上課進度影片:http://chiamingyen.github.io/kmolab/blog/ji-suan-ji-cheng-shi-er.html
+    上課進度影片 : http://chiamingyen.github.io/kmolab/blog/ji-suan-ji-cheng-shi-er.html
 
 W3：
 
-    課程導引網誌: http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
+    課程導引網誌 : http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
 
     程式能力：工具、特定格式 口語、文字、2D、3D、理論分析、實作=>表達程式能力 
 
@@ -33,15 +33,15 @@ w4 :
 
     Sharex : https://getsharex.com/
 
-    2016fallcp 計算機程式課程 blog: http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
+    2016fallcp 計算機程式課程 blog : http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
 
-    程式測試: http://8888.kmol.info
+    程式測試 : http://8888.kmol.info
 
-    程式:https://github.com/mdecourse/2016fallcp/blob/master/Python3Programs.txt
+    程式 : https://github.com/mdecourse/2016fallcp/blob/master/Python3Programs.txt
 
 w5 : 
 
-    vimeo:https://vimeo.com/ 用信箱登入
+    vimeo : https://vimeo.com/ 用信箱登入
 
     虎尾科大機械設計系:https://vimeo.com/user24079973
     
