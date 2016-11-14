@@ -37,11 +37,14 @@ w4 :
 
     程式測試 : http://8888.kmol.info
 
-    程式 : https://github.com/mdecourse/2016fallcp/blob/master/Python3Programs.txt
+    程式 : https://github.com/mdecourse/2016fallcp/blog/master/Python3Programs.txt
 
 w5 : 
 
     vimeo : https://vimeo.com/ 用信箱登入
 
     虎尾科大機械設計系:https://vimeo.com/user24079973
+
+w10 :
     
+    樹狀架構特性 : 
